@@ -1,0 +1,13 @@
+DATA QUALITY SUMMARY
+Datasets loaded: 10
+aum_by_fund_house: 90 rows, 0 missing values, 0 duplicate rows
+benchmark_indices: 8050 rows, 0 missing values, 0 duplicate rows
+category_inflows: 144 rows, 0 missing values, 0 duplicate rows
+fund_master: 40 rows, 0 missing values, 0 duplicate rows
+industry_folio_count: 21 rows, 0 missing values, 0 duplicate rows
+investor_transactions: 32778 rows, 0 missing values, 0 duplicate rows
+monthly_sip_inflows: 48 rows, 12 missing values, 0 duplicate rows
+nav_history: 46000 rows, 0 missing values, 0 duplicate rows
+portfolio_holdings: 322 rows, 0 missing values, 0 duplicate rows
+scheme_performance: 40 rows, 0 missing values, 0 duplicate rows
+AMFI codes checked: 40, missing from nav_history: 0
